@@ -1,9 +1,9 @@
 # Table of Content
 
-1.	[Philosophy of the Project](https://github.com/Xcov19/project-healthcare/wiki/Project-Wiki-Documentation#philosophy-of-the-project)
-2.	[Project Structure](https://github.com/Xcov19/project-healthcare/wiki/Project-Wiki-Documentation#project-structure)
-3.	[Low-Level Design Philosophy and Architecture Patterns](https://github.com/Xcov19/project-healthcare/wiki/Project-Wiki-Documentation#low-level-design-philosophy-and-architecture-patterns)
-4.  [How to Contribute](https://github.com/Xcov19/project-healthcare/wiki/Project-Wiki-Documentation#how-to-contribute)
+1.	[Philosophy of the Project](#philosophy-of-the-project)
+2.	[Project Structure](#project-structure)
+3.	[Low-Level Design Philosophy and Architecture Patterns](#low-level-design-philosophy-and-architecture-patterns)
+4.  [How to Contribute](#how-to-contribute)
 
 ## 1. Philosophy of the Project
 
