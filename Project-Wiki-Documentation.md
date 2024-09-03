@@ -5,7 +5,7 @@
 3.	[Low-Level Design Philosophy and Architecture Patterns](#low-level-design-philosophy-and-architecture-patterns)
 4.  [How to Contribute](#how-to-contribute)
 
-## 1. Philosophy of the Project
+## Philosophy of the Project
 
 The Healthcare Commons Platform aims to bridge the gap between healthcare equity and accessibility. The platform is designed to empower telemedicine companies, public health departments, healthcare nonprofits, and healthtech startups by connecting patients with critical healthcare resources, especially in underserved areas. The project is built with an open-source ethos, allowing for transparency, community contributions, and collaboration, while maintaining the integrity and security required for handling sensitive healthcare data.
 
@@ -16,7 +16,7 @@ The Healthcare Commons Platform aims to bridge the gap between healthcare equity
 	•	Open Source and Community-Driven: Encourages contributions from the community, fostering innovation and ensuring that the platform can evolve with the latest technological advancements.
 	•	Data Privacy and Security: Ensures that all patient data is handled with the utmost care, complying with relevant healthcare regulations and standards.
 
-## 2. Project Structure
+## Project Structure
 
 The project is organized into several key directories, each serving a specific purpose:
 
@@ -34,7 +34,7 @@ The project is organized into several key directories, each serving a specific p
 	•	CONTRIBUTING.md: Guidelines for contributing to the project.
 	•	README.md: Overview of the project, including setup instructions and basic usage.
 
-## 3. Low-Level Design Philosophy and Architecture Patterns
+## Low-Level Design Philosophy and Architecture Patterns
 
 ### Low-Level Design Philosophy
 
@@ -98,7 +98,7 @@ graph TD;
 ```
 
 
-## 4. How to Contribute
+## How to Contribute
 
 ### 1. Follow these Steps
 See [CONTRIBUTING](https://github.com/Xcov19/project-healthcare/blob/main/CONTRIBUTING.md)
